@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CEFR Part 3: บทความเติมคำ (Cloze Test)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>CEFR Part 3: แบบทดสอบเติมคำในบทความ</h1>
+      <p class="subtitle">ฝึกเติมคำศัพท์และโครงสร้างไวยากรณ์ภาษาอังกฤษจากบทความ 11 เรื่อง (ข้อ 21–27 ต่อบทความ)</p>
+
+      <div class="stats-bar">
+        <div class="stats-text">
+          <span>ทำแล้ว: <strong id="answeredCount">0</strong> / <strong id="totalBlanks">0</strong> ช่อง</span>
+          <span>คะแนน: <strong id="scoreCount">0</strong> / <strong id="totalBlanksScore">0</strong></span>
+        </div>
+        <div class="actions">
+          <button id="checkAllBtn" class="btn btn-primary" type="button">ตรวจคำตอบบทนี้</button>
+          <button id="resetPassageBtn" class="btn btn-secondary" type="button">ล้างคำตอบบทนี้</button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="passageNav" class="passage-nav" aria-label="เลือกบทความ"></nav>
+
+    <main id="quizArea" class="quiz-card"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
