@@ -40,7 +40,7 @@ const PASSAGES = [
       " draw. He is learning a lot from her. For example, they often go to museums. They walk around and talk about what kinds ",
       { num: 23, answer: "of" },
       " paintings they like. Sometimes, they spend time in a park, where they sit quietly and draw. My sister teaches my son that it ",
-      { num: 24, answer: "is good" },
+      { num: 24, answer: "is" },
       " to learn about nature. They often take long walks to look at trees ",
       { num: 25, answer: "and" },
       " flowers. Yesterday, my son showed me his picture of a tree. ",
