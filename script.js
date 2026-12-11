@@ -129,7 +129,7 @@ const PASSAGES = [
       { num: 24, answer: "When" },
       " they get home, they can wash any fruits and vegetables. They can stir with a spoon, and break ",
       { num: 25, answer: "an" },
-      " egg into a bowl. You can also teach them to set the table before dinner, and to ",
+      " LLegg into a bowl. You can also teach them to set the table before dinner, and to ",
       { num: 26, answer: "wash" },
       " the dishes after. They will ",
       { num: 27, answer: "be" },
